@@ -1,0 +1,188 @@
+/* ===============================
+   QuickEdit Editor
+   Version 1.0
+================================ */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background:#1b1d22;
+    color:#fff;
+    font-family:Arial,Helvetica,sans-serif;
+    overflow:hidden;
+}
+
+/* ---------------- Header ---------------- */
+
+header{
+    height:60px;
+    background:#23262d;
+    border-bottom:1px solid #333;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    padding:0 20px;
+}
+
+.logo{
+    font-size:24px;
+    font-weight:bold;
+    color:#4f8cff;
+}
+
+.menu{
+    display:flex;
+    gap:10px;
+}
+
+.menu button{
+    background:transparent;
+    border:none;
+    color:#fff;
+    padding:10px 15px;
+    border-radius:8px;
+    cursor:pointer;
+    transition:.2s;
+}
+
+.menu button:hover{
+    background:#3a3f49;
+}
+
+#saveBtn{
+    background:#4f8cff;
+    color:#fff;
+    border:none;
+    padding:10px 18px;
+    border-radius:8px;
+    cursor:pointer;
+}
+
+#saveBtn:hover{
+    background:#2f6fff;
+}
+
+/* ---------------- Workspace ---------------- */
+
+.workspace{
+    display:grid;
+    grid-template-columns:70px 1fr 280px;
+    height:calc(100vh - 60px);
+}
+
+/* ---------------- Toolbar ---------------- */
+
+.toolbar{
+    background:#23262d;
+    border-right:1px solid #333;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    padding-top:15px;
+}
+
+.toolbar button{
+    width:50px;
+    height:50px;
+    margin-bottom:10px;
+    border:none;
+    background:#2f333d;
+    color:white;
+    border-radius:10px;
+    cursor:pointer;
+    font-size:22px;
+    transition:.2s;
+}
+
+.toolbar button:hover{
+    background:#4f8cff;
+}
+
+/* ---------------- Canvas ---------------- */
+
+.canvasArea{
+    background:#2c313c;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    overflow:auto;
+}
+
+canvas{
+    background:white;
+    box-shadow:0 10px 30px rgba(0,0,0,.4);
+    max-width:95%;
+    max-height:95%;
+}
+
+/* ---------------- Right Panel ---------------- */
+
+.rightPanel{
+    background:#23262d;
+    border-left:1px solid #333;
+    padding:20px;
+    overflow:auto;
+}
+
+.rightPanel h3{
+    margin-bottom:15px;
+}
+
+.layer{
+    background:#2f333d;
+    padding:10px;
+    border-radius:8px;
+    margin-bottom:10px;
+}
+
+.layer.active{
+    border:2px solid #4f8cff;
+}
+
+.rightPanel label{
+    display:block;
+    margin-top:15px;
+    margin-bottom:5px;
+    color:#aaa;
+}
+
+.rightPanel input[type="color"]{
+    width:100%;
+    height:40px;
+    border:none;
+}
+
+.rightPanel input[type="range"]{
+    width:100%;
+}
+
+.ads{
+    margin-top:30px;
+    border:2px dashed #555;
+    border-radius:10px;
+    padding:20px;
+    text-align:center;
+    color:#888;
+}
+
+/* ---------------- Responsive ---------------- */
+
+@media(max-width:900px){
+
+.workspace{
+    grid-template-columns:60px 1fr;
+}
+
+.rightPanel{
+    display:none;
+}
+
+.menu{
+    display:none;
+}
+
+}

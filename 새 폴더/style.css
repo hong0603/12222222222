@@ -1,0 +1,193 @@
+/* ===========================
+   QuickEdit - style.css
+   =========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:Arial, Helvetica, sans-serif;
+    background:#111827;
+    color:#fff;
+    line-height:1.6;
+}
+
+/* Header */
+
+header{
+    position:sticky;
+    top:0;
+    z-index:999;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 8%;
+    background:#1f2937;
+    border-bottom:1px solid #2d3748;
+}
+
+.logo{
+    font-size:32px;
+    font-weight:bold;
+    color:#4f8cff;
+}
+
+nav{
+    display:flex;
+    gap:25px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    transition:.3s;
+}
+
+nav a:hover{
+    color:#4f8cff;
+}
+
+/* Hero */
+
+.hero{
+    padding:120px 20px;
+    text-align:center;
+}
+
+.hero h1{
+    font-size:56px;
+    margin-bottom:20px;
+}
+
+.hero p{
+    color:#b5b5b5;
+    font-size:20px;
+    margin-bottom:35px;
+}
+
+.start{
+    display:inline-block;
+    background:#4f8cff;
+    color:white;
+    text-decoration:none;
+    padding:16px 42px;
+    border-radius:10px;
+    font-size:18px;
+    transition:.3s;
+}
+
+.start:hover{
+    background:#2b6fff;
+    transform:translateY(-3px);
+}
+
+/* Upload */
+
+.upload{
+    width:90%;
+    max-width:900px;
+    margin:auto;
+    padding:50px;
+    text-align:center;
+    background:#1f2937;
+    border-radius:20px;
+}
+
+.upload input{
+    margin-top:20px;
+    color:white;
+}
+
+/* Tool Cards */
+
+.tools{
+    padding:80px 8%;
+}
+
+.tools h2{
+    text-align:center;
+    margin-bottom:50px;
+    font-size:40px;
+}
+
+.grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:#1f2937;
+    padding:35px;
+    border-radius:18px;
+    text-align:center;
+    transition:.3s;
+    cursor:pointer;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+    box-shadow:0 15px 40px rgba(0,0,0,.35);
+}
+
+.card h3{
+    margin-top:15px;
+}
+
+/* Ads */
+
+.ads{
+    width:90%;
+    max-width:1000px;
+    margin:60px auto;
+    padding:40px;
+    text-align:center;
+    border:2px dashed #555;
+    border-radius:15px;
+    color:#999;
+}
+
+/* Footer */
+
+footer{
+    margin-top:60px;
+    padding:40px;
+    background:#0b1220;
+    text-align:center;
+    color:#999;
+}
+
+/* Responsive */
+
+@media(max-width:768px){
+
+header{
+    flex-direction:column;
+    gap:20px;
+}
+
+nav{
+    flex-wrap:wrap;
+    justify-content:center;
+}
+
+.hero h1{
+    font-size:36px;
+}
+
+.hero p{
+    font-size:17px;
+}
+
+.upload{
+    padding:25px;
+}
+
+}
